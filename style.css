@@ -1,0 +1,16 @@
+*{
+    margin-left:100px;
+}
+h1,h3{
+    color:cadetblue;
+}
+h2,h4{
+    color:aqua;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+body{
+    background-color:darkviolet
+}
+h1{
+    font-size:larger;
+}
